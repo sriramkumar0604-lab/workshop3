@@ -1,2 +1,3 @@
 BaseAaddress
 Added via dev branch
+Application insights
